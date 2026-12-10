@@ -75,6 +75,67 @@ Project Managers coordinate delivery activities, manage schedules, risks, and co
 
 ---
 
+## QA / Test Engineers
+
+### Role Summary
+QA / Test Engineers validate that features meet acceptance criteria and quality standards before release.
+
+### Responsibilities
+- Define test plans and QA approach during planning
+- Run manual, integration, and end-to-end smoke tests
+- Report defects with clear reproduction steps
+- Confirm Definition of Done before release
+
+### Goals
+- Catch defects early and prevent regressions
+- Keep release quality predictable
+
+### Typical Communication
+- Daily standups and defect triage
+- Test results in PRs and release sign-off
+
+---
+
+## Stakeholders / Sponsors
+
+### Role Summary
+Stakeholders and Sponsors provide input, approvals, and funding or priority decisions, and are the final escalation level for business-impacting issues.
+
+### Responsibilities
+- Align on priorities and success metrics at initiation
+- Review milestone demos and provide timely feedback
+- Approve go/no-go decisions and resolve escalated blockers
+
+### Goals
+- Ensure delivered work supports business outcomes
+- Stay informed with minimal overhead
+
+### Typical Communication
+- Monthly stakeholder updates
+- Milestone demos and escalation meetings
+
+---
+
+## Product Leads
+
+### Role Summary
+Product Leads own the product direction for a project and review one-pagers, scope, and priority trade-offs alongside the Project Manager.
+
+### Responsibilities
+- Review and approve the Project One-pager
+- Resolve Level 2 escalations with the PM and dependent teams
+- Keep the roadmap aligned with company strategy
+
+### Goals
+- Clear ownership and accountability for product outcomes
+- Fast, well-informed prioritization decisions
+
+### Typical Communication
+- Weekly sync with PM and Product Managers
+- Roadmap reviews and escalation discussions
+
+---
+
 ## How these personas are used in the exercise
 - Use these persona definitions to frame scenarios and sample interactions in the Skills Exercise.
 - Each persona can be used as a persona prompt for Copilot Spaces to shape role-specific guidance.
